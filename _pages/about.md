@@ -39,7 +39,7 @@ Vikas Thamizharasan, **Nikitas Chatzis**, Iliyan Georgiev, Matthew Fisher, Evang
 
 - **WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors** \
 _arxiv preprint_ \
-Akis Iochanas, **Nikitas Chatzis**, Marois Loizou, Evangelos Kalogeraks \
+Akis Iochanas, **Nikitas Chatzis**, Marios Loizou, Evangelos Kalogeraks \
 [[paper](https://arxiv.org/abs/2611.38206)] [[code](https://github.com/Akou-v1/WIS3R)]
 
 [//]: #
