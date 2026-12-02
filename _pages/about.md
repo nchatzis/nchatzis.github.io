@@ -19,7 +19,9 @@ with [prof. Aggelos Pikrakis](https://scholar.google.com/citations?user=hPZSYsgA
 **I am looking for a Research Internship for Summer 2027. Feel free to get in touch!**
 
 ## Recent News
-- **Sept. 2026:** [Rigel3D](https://arxiv.org/abs/2605.13129) has been accepted at NeurIPS 2026! Stay tuned for code and checkpoint release!
+- **Dec. 2026:** Travelling to Sydney to attend NeurIPS 2026!
+- **Nov. 2026:** We have released a new [preprint](https://arxiv.org/abs/2611.38206) on image-watermarking that survives 3D-reconstruction attacks!
+- **Sept. 2026:** [Rigel3D](https://arxiv.org/abs/2605.13129) has been accepted at NeurIPS 2026!
 
 ## Publications
 
@@ -34,6 +36,11 @@ Vikas Thamizharasan, **Nikitas Chatzis**, Iliyan Georgiev, Matthew Fisher, Evang
 [[paper](https://ieeexplore.ieee.org/abstract/document/11491985)] [[page](https://vikastmz.github.io/MSD/)]
 
 ### Pre-prints
+
+- **WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors** \
+_arxiv preprint_ \
+Akis Iochanas, **Nikitas Chatzis**, Marois Loizou, Evangelos Kalogeraks \
+[[paper](https://arxiv.org/abs/2611.38206)] [[code](https://github.com/Akou-v1/WIS3R)]
 
 [//]: #
 
